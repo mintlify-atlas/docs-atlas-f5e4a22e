@@ -1,0 +1,111 @@
+{
+  "projectType": "api-service",
+  "projectName": "JSIFEN API",
+  "projectDescription": "Java REST API for Paraguay's SIFEN Electronic Invoicing System with clean architecture",
+  "theme": "linden",
+  "primaryColor": "#1e40af",
+  "lightColor": "#3b82f6",
+  "darkColor": "#1e3a8a",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/overview",
+              "configuration/sifen-properties",
+              "configuration/certificates",
+              "configuration/environments"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/clean-architecture",
+              "architecture/layers"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/authentication",
+              "guides/error-handling",
+              "guides/testing",
+              "guides/deployment"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Invoices",
+            "pages": [
+              "api/invoices/generate-xml",
+              "api/invoices/receive-async",
+              "api/invoices/query-de"
+            ]
+          },
+          {
+            "group": "Queries",
+            "pages": [
+              "api/queries/ruc",
+              "api/queries/batch"
+            ]
+          },
+          {
+            "group": "Events",
+            "pages": [
+              "api/events/cancel"
+            ]
+          },
+          {
+            "group": "System",
+            "pages": [
+              "api/system/health"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Electronic invoice generation and XML signing",
+    "Document query by CDC (Control Code)",
+    "RUC (Taxpayer registry) lookup",
+    "Event cancellation",
+    "Batch processing queries",
+    "Async invoice reception",
+    "Clean Architecture implementation",
+    "OpenAPI/Swagger documentation"
+  ],
+  "publicApiSurface": [
+    "POST /factura/xml/generar - Generate and sign invoice XML",
+    "POST /factura/async/recibe - Receive invoice asynchronously",
+    "POST /consulta/de/xml - Query electronic document (XML)",
+    "POST /consulta/de/json - Query electronic document (JSON)",
+    "POST /consulta/ruc - Query RUC information",
+    "POST /consulta/lote - Query batch status",
+    "POST /evento/cancelar - Cancel event",
+    "GET /sifen/health - SIFEN system health check"
+  ]
+}
